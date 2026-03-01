@@ -1,0 +1,7 @@
+{
+    "xUnit": {
+        "parallelAlgorithm": "aggressive",
+        "maxParallelThreads": "1x",
+        "parallelizeTestCollections": true
+    }
+}

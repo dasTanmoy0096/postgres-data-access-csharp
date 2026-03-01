@@ -1,0 +1,13 @@
+<Project>
+    <PropertyGroup>
+        <DirectoryBuildPropsPath>$(MSBuildThisFileDirectory)/../Directory.Build.props</DirectoryBuildPropsPath>
+    </PropertyGroup>
+
+    <Import Project="Sdk.props" Sdk="Microsoft.NET.Sdk" />
+
+    <ItemGroup>
+        <ProjectReference Include="../../src/Data/Data.csproj" />
+    </ItemGroup>
+
+    <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
+</Project>

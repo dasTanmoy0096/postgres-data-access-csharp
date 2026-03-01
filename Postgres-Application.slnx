@@ -1,0 +1,9 @@
+<Solution>
+    <Project Path="src/Data/Data.csproj" />
+    <Project Path="src/Logic/Logic.csproj" />
+    <Project Path="src/Terminal/Terminal.csproj" />
+
+    <Project Path="test/DataTests/DataTests.csproj" />
+    <Project Path="test/LogicTests/LogicTests.csproj" />
+    <Project Path="test/TerminalTests/TerminalTests.csproj" />
+</Solution>
